@@ -1,0 +1,9 @@
+{
+  "name": "Stillpoint OS — Mood Journal",
+  "short_name": "Stillpoint",
+  "description": "A premium local-first AI mood journal with mood analysis, patterns, recovery, and weekly review.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f1e9",
+  "theme_color": "#b66d3a"
+}
